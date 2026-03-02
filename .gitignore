@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.env
+.venv
+/.idea
+/.vscode
+.DS_Store
+/data
+.pytest_cache
+google_credentials.json
